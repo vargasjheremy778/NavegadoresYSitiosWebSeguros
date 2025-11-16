@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reconocer Sitios Web No Seguros</title>
+ <link rel="stylesheet" href="/css/menu.css">
+    <link rel="stylesheet" href="/css/sitiosnoseguros.css">
+    <link rel="stylesheet" href="/css/general.css">
+</head>
+<body>
+<!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html" class="current">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+
+  <!-- Encabezado específico -->
+  <header class="header">
+    <div class="container">
+      <h1 id="title-detect">Reconocer Sitios No Seguros</h1>
+      <p id="subtitle-detect">
+        Pasos manuales y herramientas automáticas para validar la seguridad web.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+
+    <!-- Métodos manuales -->
+<section id="manual-checks" class="feature-card">
+  <h2 id="heading-manual">Métodos Manuales</h2>
+  <ol id="list-manual">
+    <li id="manual-cert">
+      <strong>Verificar certificado SSL/TLS:</strong> Haz clic en el candado y revisa que el certificado sea válido, vigente y emitido por una autoridad confiable.
+    </li>
+    <li id="manual-url">
+      <strong>Analizar la URL:</strong> busca typosquatting, caracteres extraños o dominios sospechosos.
+    </li>
+    <li id="manual-whois">
+      <strong>Revisar reputación:</strong> consulta WHOIS y antigüedad del dominio.
+    </li>
+    <li id="manual-content">
+      <strong>Evaluar contenido:</strong> textos mal traducidos, errores ortográficos o pop-ups excesivos son señales de alerta.
+    </li>
+    <li id="manual-privacy">
+      <strong>Política de privacidad y contacto:</strong> verifica que exista aviso legal claro, dirección física y datos de contacto reales.
+    </li>
+  </ol>
+</section>
+
+<!-- Herramientas automáticas -->
+<section id="auto-tools" class="feature-card">
+  <h2 id="heading-auto">Herramientas Automáticas</h2>
+  <div class="tools-container">
+    <div class="tool-card">
+      <h3>VirusTotal</h3>
+      <p>Analiza archivos y URLs con múltiples motores antivirus para detectar amenazas.</p>
+      <a href="https://www.virustotal.com" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>Google Safe Browsing</h3>
+      <p>Verifica si un sitio está marcado como peligroso por Google.</p>
+      <a href="https://transparencyreport.google.com/safe-browsing/overview" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>ICANN WHOIS</h3>
+      <p>Consulta información pública sobre la propiedad y registro de un dominio.</p>
+      <a href="https://lookup.icann.org" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>Talos Intelligence</h3>
+      <p>Base de datos de Cisco que evalúa la reputación de IPs y dominios.</p>
+      <a href="https://talosintelligence.com/reputation_center/" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>Kaspersky VirusDesk</h3>
+      <p>Permite subir archivos o enlaces para escaneo con el motor de Kaspersky.</p>
+      <a href="https://virusdesk.kaspersky.com" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>Norton Safe Web</h3>
+      <p>Analiza sitios web y muestra advertencias de seguridad antes de visitarlos.</p>
+      <a href="https://safeweb.norton.com" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>ESET Online Scanner</h3>
+      <p>Escáner gratuito de ESET que analiza URLs y archivos en busca de malware.</p>
+      <a href="https://www.eset.com/int/home/online-scanner/" target="_blank">Visitar sitio</a>
+    </div>
+    <div class="tool-card">
+      <h3>Trend Micro Site Safety Center</h3>
+      <p>Evalúa la reputación de sitios web y clasifica riesgos de seguridad.</p>
+      <a href="https://global.sitesafety.trendmicro.com/" target="_blank">Visitar sitio</a>
+    </div>
+  </div>
+</section>
+<!-- Sección: Inspección de cabeceras HTTP -->
+<section id="analisis-cabeceras" class="feature-card headers-analysis">
+  <h2 class="section-title">Análisis de cabeceras HTTP</h2>
+  <p class="section-intro">
+    Las cabeceras revelan mucho sobre configuraciones de seguridad. 
+    Aquí las más relevantes:
+  </p>
+  <ul class="headers-list">
+    <li class="headers-item">
+      <strong>Strict-Transport-Security (HSTS):</strong> obliga HTTPS y evita ataques de downgrade.
+    </li>
+    <li class="headers-item">
+      <strong>Content-Security-Policy (CSP):</strong> limita origen de scripts y recursos para prevenir XSS.
+    </li>
+    <li class="headers-item">
+      <strong>X-Frame-Options:</strong> impide que tu sitio se cargue en iframes maliciosos (clickjacking).
+    </li>
+    <li class="headers-item">
+      <strong>Referrer-Policy:</strong> controla qué datos de referencia envía el navegador.
+    </li>
+  </ul>
+</section>
+
+<!-- Sección: Validación avanzada de certificados -->
+<section id="certificados-avanzados" class="feature-card cert-adv">
+  <h2 class="section-title">Validación avanzada de certificados</h2>
+  <p class="section-intro">
+    Más allá de verificar fecha y emisor, considera:
+  </p>
+  <ol class="cert-list">
+    <li class="cert-item">
+      <strong>OCSP Stapling:</strong> revisa respuesta del emisor para evitar ataques de revocación falsas.
+    </li>
+    <li class="cert-item">
+      <strong>Preload HSTS:</strong> comprueba si el dominio está en la lista integrada de navegadores.
+    </li>
+    <li class="cert-item">
+      <strong>Pinning de clave pública:</strong> compara el “fingerprint” del certificado con uno conocido.
+    </li>
+  </ol>
+</section>
+
+<!-- Sección: Herramientas de captura y análisis de tráfico -->
+<section id="analisis-red" class="feature-card network-tools">
+  <h2 class="section-title">Herramientas de captura y análisis de tráfico</h2>
+  <p class="section-intro">
+    Para atacar más a fondo, intercepta y revisa el tráfico:
+  </p>
+  <ul class="tools-list">
+    <li class="tools-item">
+      <strong>Wireshark:</strong> inspecciona paquetes, detecta descifrado débil o retransmisiones inseguras.
+    </li>
+    <li class="tools-item">
+      <strong>Fiddler:</strong> depura peticiones HTTP(S), modifica headers sobre la marcha.
+    </li>
+    <li class="tools-item">
+      <strong>Burp Suite:</strong> proxy avanzado para pruebas de seguridad web y automatización de escaneo.
+    </li>
+  </ul>
+</section>
+
+<!-- Sección: Casos reales de phishing -->
+<section id="casos-phishing" class="feature-card phishing-cases">
+  <h2 class="section-title">Casos reales de phishing y lecciones aprendidas</h2>
+  <dl class="phishing-dl">
+    <dt class="case-title">Falsa página bancaria 2021</dt>
+    <dd class="case-desc">
+      Dominio con typo “banc0.gov” usó SSL válido de Let’s Encrypt. 
+      Aprendizaje: revisa cuidadosamente el dominio, no solo el candado.
+    </dd>
+    <dt class="case-title">Correo de “Google Drive” 2022</dt>
+    <dd class="case-desc">
+      Adjuntaban un enlace corto bit.ly → redirigía a servidor comprometido. 
+      Aprendizaje: usa siempre herramientas de preview (p. ej. HoverCards).
+    </dd>
+    <dt class="case-title">Notificación de paquete UPS 2023</dt>
+    <dd class="case-desc">
+      Sitio clon de UPS con formulario de entrega. Certificado caducado 
+      reveló prisa del atacante. Aprendizaje: comprueba fecha de expiración.
+    </dd>
+  </dl>
+</section>
+
+<!-- Sección: Guía rápida de respuesta tras detección -->
+<section id="respuesta-incidentes" class="feature-card incident-response">
+  <h2 class="section-title">Guía rápida de respuesta tras detección</h2>
+  <ul class="response-list">
+    <li class="response-item">
+      <strong>Recolección de evidencia:</strong> guarda capturas de pantalla, registros de tráfico y cabeceras.
+    </li>
+    <li class="response-item">
+      <strong>Notificación interna:</strong> informa al equipo de seguridad de inmediato.
+    </li>
+    <li class="response-item">
+      <strong>Bloqueo temporal:</strong> añade la URL a tu WAF o proxy para prevenir más víctimas.
+    </li>
+    <li class="response-item">
+      <strong>Informe a autoridades:</strong> si es un ataque masivo, reporta a CERT o tu organismo local de ciberseguridad.
+    </li>
+  </ul>
+</section>
+  </main>
+
+  <!-- Pie de página -->
+<footer>
+        <div class="container">
+            <!-- Texto de derechos de autor -->
+            <p>© 2025 Guía Definitiva de Navegadores Seguros. Todos los derechos reservados.</p>
+            <!-- Aviso sobre la naturaleza educativa del sitio -->
+            <p>Este sitio es educativo y no sustituye el consejo de profesionales de seguridad informática.</p>
+        </div>
+    </footer>
+<script src="/js/menu.js"></script>
+</body>
+</html>

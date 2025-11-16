@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/menu.css" />
+    <link rel="stylesheet" href="/css/historia.css" />
+    <link rel="stylesheet" href="/css/general.css" />
+  </head>
+  <body>
+    <!-- Encabezado con menú hamburguesa -->
+    <header class="site-header">
+      <div class="logo">Menú</div>
+      <!-- Botón hamburguesa -->
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span class="hamburger"></span>
+      </button>
+      <!-- Menú de navegación -->
+      <div class="nav-container">
+        <nav class="main-nav">
+          <ul>
+            <li><a href="/inicio.html">Inicio</a></li>
+            <li><a href="/views/historia.html" class="current">Historia</a></li>
+
+            <!-- Submenú -->
+            <li class="has-submenu">
+              <button class="submenu-toggle">Seguridad de navegadores</button>
+              <ul class="submenu">
+                <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+                <li>
+                  <a href="/views/ninseguros.html"
+                    >Características de inseguridad</a
+                  >
+                </li>
+                <li>
+                  <a href="/views/sitiosnoseguros.html"
+                    >Reconocer sitios no seguros</a
+                  >
+                </li>
+                <li>
+                  <a href="/views/reforzarseguridad.html">Reforzar seguridad</a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+            <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+            <li>
+              <a href="/views/reportar.html" class="highlight"
+                >⚠️ Reportar sitios no seguros</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <header>
+      <h1>Explorando la Historia</h1>
+      <p>Una mirada a los eventos que moldearon el mundo</p>
+    </header>
+
+    <section id="videos">
+      <h2>¿QUÉ ES UN NAVEGADOR?</h2>
+    </section>
+
+    <div class="video-container">
+      <iframe
+        src="https://www.youtube.com/embed/xC9gh-R65Pk"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      >
+      </iframe>
+    </div>
+
+    <section id="introduccion">
+      <h2>HISTORIA DE LA NAVEGACIÓN WEB</h2>
+      <p>
+        La navegación web comenzó como una idea visionaria en los años 80,
+        cuando Tim Berners-Lee, científico británico del CERN, propuso un
+        sistema de hipertexto para compartir información entre investigadores.
+        En 1989, nació la World Wide Web, y con ella, el primer navegador
+        llamado WorldWideWeb (luego renombrado como Nexus).
+        <!-- Aquí puedes escribir una introducción general sobre la historia -->
+      </p>
+    </section>
+
+    <h2 class="titulo-evolucion">EVOLUCIÓN DE LOS NAVEGADORES WEB</h2>
+
+    <div class="bloques-evolucion">
+      <div class="bloque">
+        <h3>1993 – Mosaic</h3>
+        <p>El primer navegador gráfico. Abrió las puertas a la web moderna.</p>
+      </div>
+      <div class="bloque">
+        <h3>1994 – Netscape Navigator</h3>
+        <p>Popularizó el uso de Internet en los hogares.</p>
+      </div>
+      <div class="bloque">
+        <h3>1995 – Internet Explorer</h3>
+        <p>Dominó el mercado durante años, integrado en Windows.</p>
+      </div>
+      <div class="bloque">
+        <h3>2003 – Safari</h3>
+        <p>Navegador de Apple, optimizado para macOS y iOS.</p>
+      </div>
+      <div class="bloque">
+        <h3>2004 – Mozilla Firefox</h3>
+        <p>Enfocado en privacidad y personalización.</p>
+      </div>
+      <div class="bloque">
+        <h3>2008 – Google Chrome</h3>
+        <p>Rápido, minimalista y con gran compatibilidad web.</p>
+      </div>
+      <div class="bloque">
+        <h3>2016 – Brave</h3>
+        <p>Bloquea rastreadores y anuncios por defecto.</p>
+      </div>
+      <div class="bloque">
+        <h3>2023 – Mullvad Browser</h3>
+        <p>Diseñado para anonimato, ideal para usar con VPN.</p>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <!-- Texto de derechos de autor -->
+        <p>
+          © 2025 Guía Definitiva de Navegadores Seguros. Todos los derechos
+          reservados.
+        </p>
+        <!-- Aviso sobre la naturaleza educativa del sitio -->
+        <p>
+          Este sitio es educativo y no sustituye el consejo de profesionales de
+          seguridad informática.
+        </p>
+      </div>
+    </footer>
+
+    <script src="/js/menu.js"></script>
+  </body>
+</html>

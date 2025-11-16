@@ -1,0 +1,237 @@
+/* =========================
+   ESTILOS DEL MENÚ PRINCIPAL
+   ========================= */
+
+/* Contenedor del menú de navegación */
+.nav-container {
+  background-color: #2c3e50;
+  position: static;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Contenedor principal del menú */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Lista de elementos del menú */
+.main-nav > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Cada elemento de la lista */
+.main-nav li {
+  flex: 1;
+  text-align: center;
+}
+
+/* Enlaces del menú y botón de submenú */
+.main-nav a,
+.submenu-toggle {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 20px 10px;
+  font-weight: 500;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+}
+
+/* Hover */
+.main-nav a:hover,
+.submenu-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Línea animada debajo */
+.main-nav a::after,
+.submenu-toggle::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 3px;
+  background-color: #3498db;
+  transition: all 0.3s ease;
+}
+
+.main-nav a:hover::after,
+.submenu-toggle:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Enlace activo */
+.current {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+  border-bottom: 3px solid #3498db;
+}
+.main-nav a.current {
+  background-color: rgba(255, 255, 255, 0.2);
+  font-weight: bold;
+}
+
+/* =========================
+   BOTÓN HAMBURGUESA (base)
+   ========================= */
+.nav-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: none; /* Oculto en escritorio */
+}
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;   /* ✅ Visible al minimizar */
+    position: relative;
+    z-index: 200;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+    background: #34495e;
+    flex-direction: column; /* ✅ Vertical en móvil */
+  }
+
+  .main-nav.active {
+    display: flex;
+  }
+
+  .main-nav li {
+    flex: none;
+    width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    text-align: left;
+  }
+
+  .main-nav a,
+  .submenu-toggle {
+    padding: 15px;
+    text-align: left;
+  }
+}
+
+/* =========================
+   PIE DE PÁGINA
+   ========================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #2c3e50;
+  color: white;
+  margin-top: 30px;
+}
+
+/* =========================
+   HEADER SUPERIOR
+   ========================= */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: #fff;
+  padding: 0.5rem 1rem;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* =========================
+   HAMBURGUESA (líneas)
+   ========================= */
+.hamburger,
+.hamburger::before,
+.hamburger::after {
+  content: "";
+  display: block;
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+.nav-toggle.active .hamburger {
+  transform: rotate(45deg);
+}
+.nav-toggle.active .hamburger::before {
+  transform: rotate(-90deg) translate(5px, 0);
+}
+.nav-toggle.active .hamburger::after {
+  opacity: 0;
+}
+
+/* =========================
+   SUBMENÚ
+   ========================= */
+.has-submenu {
+  position: relative;
+}
+
+.submenu {
+  display: none;
+  flex-direction: column;
+  background-color: #34495e;
+  margin: 0;
+  padding: 0;
+}
+
+.has-submenu.open .submenu {
+  display: flex;
+}
+
+.submenu a {
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.submenu a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* =========================
+   ENLACE DESTACADO (BOTÓN)
+   ========================= */
+.main-nav a.highlight {
+  background-color: #e74c3c;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 4px;
+  margin: 0 5px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.main-nav a.highlight:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}

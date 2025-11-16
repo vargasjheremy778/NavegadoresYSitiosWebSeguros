@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursos Adicionales</title>
+  <link rel="stylesheet" href="/css/general.css">
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/recursos.css">
+</head>
+<body>
+ <!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html" class="current">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="container">
+      <h1 id="title-recursos">Recursos Adicionales</h1>
+      <p id="subtitle-recursos">
+        Herramientas, guías, plantillas y laboratorios para elevar tu seguridad web.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenido -->
+  <main class="container">
+    <section id="recursos-adicionales" class="feature-card">
+      <h2 class="section-title">Verificadores y Análisis</h2>
+      <p class="section-intro">
+        Plataformas para escanear URLs, archivos y evaluar configuraciones.
+      </p>
+      <ul>
+        <li><strong>VirusTotal:</strong> más de 70 motores de escaneo.</li>
+        <li><strong>URLScan.io:</strong> desglosa recursos cargados y detecta scripts maliciosos.</li>
+        <li><strong>SSL Server Test (Qualys):</strong> comprueba TLS y HSTS.</li>
+        <li><strong>Mozilla Observatory:</strong> analiza encabezados de seguridad y CSP.</li>
+        <li><strong>Have I Been Pwned:</strong> revisa filtraciones de correo y dominio.</li>
+      </ul>
+
+      <h2 class="section-title">Aprendizaje y Buenas Prácticas</h2>
+      <p class="section-intro">
+        Guías oficiales y benchmarks para fortalecer tu conocimiento.
+      </p>
+      <ul>
+        <li><strong>OWASP Top 10 y Cheat Sheets</strong> en español e inglés.</li>
+        <li><strong>NIST SP 800-63:</strong> autenticación y MFA.</li>
+        <li><strong>CIS Benchmarks:</strong> configuraciones seguras para SO y servicios.</li>
+        <li><strong>CTFs y cursos:</strong> SANS, eLearnSecurity, plataformas como Hack The Box.</li>
+      </ul>
+
+      <h2 class="section-title">Listas de Chequeo</h2>
+      <p class="section-intro">
+        Pasos rápidos antes de compartir datos o publicar tu sitio.
+      </p>
+      <h3>Antes de ingresar datos</h3>
+      <ul>
+        <li>Verificar HTTPS y candado.</li>
+        <li>Comprobar branding y dominio correcto.</li>
+        <li>Leer políticas de privacidad y contacto.</li>
+        <li>Asegurarse de que no haya urgencia sospechosa.</li>
+      </ul>
+      <h3>Antes de publicar tu sitio</h3>
+      <ul>
+        <li>Configurar CSP y SRI para recursos externos.</li>
+        <li>Habilitar HSTS con preload.</li>
+        <li>Bloquear APIs innecesarias con Permissions-Policy.</li>
+        <li>Auditar dependencias con SBOM y escáner de vulnerabilidades.</li>
+      </ul>
+
+      <h2 class="section-title">Plantillas Útiles</h2>
+      <p class="section-intro">
+        Ejemplos listos para copiar y ajustar.
+      </p>
+      <h3>Política de Contraseñas</h3>
+      <pre><code>
+– Longitud mínima: 16 caracteres  
+– Complejidad: mezcla de mayúsculas, minúsculas, números y símbolos  
+– Rotación: solo cuando haya indicios de compromiso  
+– Almacenamiento: gestor cifrado, nunca en texto plano  
+– MFA obligatorio para accesos críticos
+      </code></pre>
+
+      <h3>CSP Base (report-only)</h3>
+      <pre><code>
+Content-Security-Policy-Report-Only:  
+  default-src 'self';  
+  script-src 'self' https://cdn.example.com;  
+  style-src 'self' 'unsafe-inline';  
+  img-src 'self' data:;  
+  object-src 'none';  
+  report-uri /csp-report-endpoint
+      </code></pre>
+
+      <h3>Procedimiento ante Incidente</h3>
+      <pre><code>
+1. Aislar máquina o pestaña comprometida  
+2. Cambiar credenciales y revocar sesiones  
+3. Informar a TI/CERT con evidencia  
+4. Escanear sistema completo con EDR/AV  
+5. Capacitación de refuerzo
+      </code></pre>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Guía de Seguridad Web. Biblioteca de herramientas y plantillas.</p>
+      <p>Contenido en constante actualización según estándares emergentes.</p>
+    </div>
+  </footer>
+  <script src="/js/menu.js"></script>
+</body>
+</html>

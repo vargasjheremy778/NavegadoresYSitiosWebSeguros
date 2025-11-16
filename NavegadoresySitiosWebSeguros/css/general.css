@@ -1,0 +1,81 @@
+/* ESTILOS GENERALES PARA LA PAGINA */
+
+/* Estilo general del cuerpo de la página */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Tipografía utilizada en la página */
+  margin: 0; /* Elimina el margen por defecto del navegador */
+  padding: 0; /* Elimina el padding por defecto del navegador */
+  background-color: #f5f7fa; /* Color de fondo de la página */
+  color: #333; /* Color del texto principal */
+  line-height: 1.6; /* Altura de línea para mejorar la legibilidad */
+}
+
+/* Contenedor principal para el contenido */
+.container {
+  max-width: 1200px; /* Ancho máximo del contenedor */
+  margin: 0 auto; /* Centra el contenedor horizontalmente */
+  padding: 20px; /* Espaciado interno del contenedor */
+}
+
+/* Estilo para el encabezado de la página */
+.header {
+  background: linear-gradient(135deg, #2c3e50, #3498db); /* Fondo con un degradado */
+  color: white; /* Color del texto en el encabezado */
+  padding: 40px 0; /* Espaciado interno vertical del encabezado */
+  text-align: center; /* Centra el texto dentro del encabezado */
+  margin-bottom: 30px; /* Margen inferior para separar del contenido siguiente */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad al encabezado */
+}
+
+/* Estilo para el título principal (h1) */
+h1 {
+  font-size: 2.5rem; /* Tamaño de fuente del título */
+  margin: 0; /* Elimina el margen por defecto */
+  padding: 0; /* Elimina el padding por defecto */
+}
+
+/* Estilo para el texto introductorio */
+.intro-text {
+  font-size: 1.2rem; /* Tamaño de fuente del texto introductorio */
+  max-width: 800px; /* Ancho máximo del texto para mejorar la legibilidad */
+  margin: 20px auto; /* Margen superior e inferior, centrado horizontalmente */
+}
+
+/* Estilo para la imagen principal (hero image) */
+.hero-image {
+  width: 100%; /* Ancho completo del contenedor */
+  max-height: 400px; /* Altura máxima de la imagen */
+  object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+  border-radius: 8px; /* Bordes redondeados para la imagen */
+  margin-bottom: 30px; /* Margen inferior para separar de contenido siguiente */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad a la imagen */
+}
+
+/* Estilo para la sección de características */
+.features {
+  display: grid; /* Utiliza un diseño de cuadrícula para las características */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Crea columnas que se adaptan al tamaño de la pantalla */
+  gap: 20px; /* Espacio entre las tarjetas de características */
+  margin: 40px 0; /* Margen superior e inferior para separar de contenido adyacente */
+}
+
+/* Estilo para cada tarjeta de característica */
+.feature-card {
+  background: white; /* Color de fondo de la tarjeta */
+  border-radius: 8px; /* Bordes redondeados para la tarjeta */
+  padding: 20px; /* Espaciado interno de la tarjeta */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para dar profundidad a la tarjeta */
+  transition: transform 0.3s ease; /* Transición suave para el efecto de hover */
+}
+
+/* Efecto hover para las tarjetas de características */
+.feature-card:hover {
+  transform: translateY(-5px); /* Eleva la tarjeta ligeramente al pasar el mouse */
+}
+
+/* Estilo para el título dentro de la tarjeta de característica */
+.feature-card h3 {
+  color: #2980b9; /* Color del texto del título de la tarjeta */
+  margin-top: 0; /* Elimina el margen superior por defecto */
+}
+

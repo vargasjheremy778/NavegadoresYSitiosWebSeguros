@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reforzar Seguridad</title>
+  <link rel="stylesheet" href="/css/general.css">
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/reforzar.css">
+</head>
+<body>
+<!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html" class="current">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="container">
+      <h1 id="title-reforzar">Reforzar Seguridad</h1>
+      <p id="subtitle-reforzar">
+        Conjunto completo de prácticas, checklist y herramientas para blindar tu navegación y proteger tus datos.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenido -->
+  <main class="container">
+    <section id="reforzar-seguridad" class="feature-card">
+      <h2 class="section-title">Checklist Esencial</h2>
+      <p class="section-intro">
+        Antes de nada, asegúrate de cubrir las prácticas básicas que reducen más del 80% de los ataques comunes.
+      </p>
+      <ul class="checklist">
+        <li><strong>Navegador siempre actualizado:</strong> activa parches automáticos y comprueba la versión cada mes.</li>
+        <li><strong>HTTPS y candado:</strong> verifica certificado, pincha el icono y comprueba la fecha y el emisor.</li>
+        <li><strong>Gestor de contraseñas:</strong> usa uno para generar y almacenar claves únicas de mínimo 16 caracteres.</li>
+        <li><strong>Autenticación multifactor (MFA):</strong> prioriza FIDO2 o TOTP sobre SMS; guarda siempre los códigos de respaldo.</li>
+        <li><strong>Extensiones verificadas:</strong> revisa reputación y permisos; evita extensiones abandonadas o con baja adopción.</li>
+        <li><strong>Bloqueadores de rastreadores:</strong> instala uBlock Origin, Privacy Badger o funcionalidades nativas del navegador.</li>
+        <li><strong>Descargas seguras:</strong> limita descargas a fuentes oficiales y escanea con VirusTotal antes de abrir.</li>
+      </ul>
+
+      <h2 class="section-title">Acciones Inmediatas</h2>
+      <p class="section-intro">
+        Si detectas algún riesgo o fallo, estas acciones rápidas te ayudan a mitigar el daño al instante.
+      </p>
+      <ul>
+        <li><strong>Cerrar pestañas sospechosas:</strong> limpia historial y caché tras cerrar.</li>
+        <li><strong>Escaneo antivirus:</strong> ejecuta un análisis completo y emplea herramientas online como Bitdefender Online Scanner.</li>
+        <li><strong>Cambiar credenciales:</strong> si ingresaste datos en un sitio dudoso, renueva contraseña y revisa actividad de la cuenta.</li>
+        <li><strong>Monitorear alertas:</strong> habilita notificaciones de inicio de sesión inusual y revisa dispositivos conectados.</li>
+      </ul>
+
+      <h2 class="section-title">Señales de Sitio No Seguro</h2>
+      <p class="section-intro">
+        Estos indicadores suelen estar presentes antes de que te des cuenta del riesgo.
+      </p>
+      <table class="render-table">
+        <thead>
+          <tr>
+            <th>Señal</th>
+            <th>Qué buscar</th>
+            <th>Reacción recomendada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Certificado inválido</td>
+            <td>Nombre de dominio distinto o caducado</td>
+            <td>Salir y buscar URL en fuente oficial</td>
+          </tr>
+          <tr>
+            <td>HTTP en lugar de HTTPS</td>
+            <td>Falta candado o HTTPS</td>
+            <td>No ingresar datos, buscar versión segura</td>
+          </tr>
+          <tr>
+            <td>Mensajes urgentes</td>
+            <td>“Cuenta bloqueada en 5 min”</td>
+            <td>Contactar al servicio real por canal oficial</td>
+          </tr>
+          <tr>
+            <td>Descargas forzadas</td>
+            <td>Plugins, APKs o actualizaciones obligatorias</td>
+            <td>Cancelar, verificar hash y escanear offline</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 class="section-title">Configuración Avanzada</h2>
+      <p class="section-intro">
+        Encabezados HTTP recomendados para reforzar tu sitio y bloquear vectores de ataque.
+      </p>
+      <ul>
+        <li><strong>Content-Security-Policy:</strong> restringe orígenes de scripts y objetos.</li>
+        <li><strong>Strict-Transport-Security:</strong> fuerza HTTPS incluyendo subdominios.</li>
+        <li><strong>X-Content-Type-Options:</strong> bloquea MIME sniffing.</li>
+        <li><strong>Referrer-Policy:</strong> minimiza exposición de URL en cabeceras Referer.</li>
+      </ul>
+
+      <h2 class="section-title">Plan de Respuesta a Incidentes</h2>
+      <p class="section-intro">
+        Guía paso a paso para reaccionar ante un incidente de seguridad.
+      </p>
+      <ol class="mitigation-list">
+        <li><strong>Detectar y Aislar:</strong> identifica la pestaña o proceso comprometido y ciérralo.</li>
+        <li><strong>Cambiar Credenciales:</strong> prioriza cuentas críticas (correo, banca).</li>
+        <li><strong>Revocar Sesiones:</strong> expulsa dispositivos desconocidos.</li>
+        <li><strong>Documentar y Reportar:</strong> guarda fechas, URLs y evidencia para auditoría.</li>
+        <li><strong>Revisión Mensual:</strong> actualiza, escanea y prueba restauración de backups.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Guía de Seguridad Web. Todas las prácticas actualizadas.</p>
+      <p>Este material es informativo y no sustituye asesoría profesional.</p>
+    </div>
+  </footer>
+  <script src="/js/menu.js"></script>
+</body>
+</html>

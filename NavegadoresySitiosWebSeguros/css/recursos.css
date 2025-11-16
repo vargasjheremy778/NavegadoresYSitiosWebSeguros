@@ -1,0 +1,58 @@
+:root {
+  --primary-color:   #16a085;
+  --secondary-color: #1abc9c;
+  --text-color:      #343a40;
+  --border-card:     #dcdcdc;
+}
+
+ Tarjetas de sección /
+.feature-card {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+ Títulos de sección /
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--primary-color);
+  border-left: 4px solid var(--secondary-color);
+  padding-left: 0.75rem;
+}
+
+ Textos introductorios /
+.section-intro {
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+ Listas de recursos /
+ul {
+  margin-bottom: 1rem;
+}
+ul li {
+  margin-bottom: 0.5rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+
+ Bloques de código y plantillas /
+pre {
+  background: #f0f4f7;
+  border: 1px solid var(--border-card);
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+code {
+  font-family: monospace;
+  background: #e7eaeef0;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}

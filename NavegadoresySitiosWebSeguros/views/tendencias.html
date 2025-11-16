@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tendencias Futuras</title>
+  <link rel="stylesheet" href="/css/general.css">
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/tendencias.css">
+</head>
+<body>
+<!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html" class="current">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="container">
+      <h1 id="title-tendencias">Tendencias Futuras</h1>
+      <p id="subtitle-tendencias">
+        Lo que viene en seguridad web: autenticación, IA, privacidad y criptografía pos-cuántica.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenido -->
+  <main class="container">
+    <section id="tendencias-futuras" class="feature-card">
+      <h2 class="section-title">Autenticación sin contraseña</h2>
+      <p class="section-intro">
+        El reemplazo de contraseñas por passkeys y biometría está acelerándose.
+      </p>
+      <ul>
+        <li><strong>FIDO2/WebAuthn:</strong> resistente a phishing, basado en par de claves públicas/privadas.</li>
+        <li><strong>Passkeys móviles:</strong> sincronización segura entre smartphone y PC.</li>
+        <li><strong>Llaves físicas:</strong> U2F/FIDO para entornos corporativos críticos.</li>
+      </ul>
+
+      <h2 class="section-title">IA en ataques y defensa</h2>
+      <p class="section-intro">
+        La inteligencia artificial potencia tanto técnicas ofensivas como defensivas.
+      </p>
+      <h3>Ataques potenciados</h3>
+      <ul>
+        <li>Phishing hiperpersonalizado con generación de voz y texto.</li>
+        <li>Automatización de encadenado de exploits.</li>
+      </ul>
+      <h3>Defensas automatizadas</h3>
+      <ul>
+        <li>Modelos de detección anómala en tráfico HTTPS.</li>
+        <li>Respuesta automática: aislamiento de sesiones y revocación de tokens.</li>
+      </ul>
+
+      <h2 class="section-title">Zero Trust & Supply Chain</h2>
+      <p class="section-intro">
+        Arquitecturas que asumen hostilidad de la red desde el diseño.
+      </p>
+      <ul>
+        <li><strong>Zero Trust:</strong> “nunca confiar, siempre verificar” en cada petición.</li>
+        <li><strong>SBOM:</strong> inventario de componentes para auditar dependencias.</li>
+        <li><strong>CI/CD seguro:</strong> escaneo de secretos, análisis de licencias y firma de artefactos.</li>
+      </ul>
+
+      <h2 class="section-title">Privacidad por diseño</h2>
+      <p class="section-intro">
+        Medidas que limitan el fingerprinting y el seguimiento cross-site.
+      </p>
+      <ul>
+        <li>Aislamiento de sitios en procesos separados.</li>
+        <li>Bloqueo de third-party cookies y fingerprinting.</li>
+        <li>Permissions-Policy estricta para APIs sensibles.</li>
+      </ul>
+
+      <h2 class="section-title">Criptografía pos-cuántica</h2>
+      <p class="section-intro">
+        Prepararse para ataques futuros obligará a:
+      </p>
+      <ul>
+        <li>Implementar esquemas híbridos TLS 1.3 + algoritmos pos-cuánticos.</li>
+        <li>Rotar certificados y auditar infraestructura PKI antes de 2030.</li>
+      </ul>
+
+      <h2 class="section-title">Predicciones Prácticas</h2>
+      <ol class="mitigation-list">
+        <li>Passkeys por defecto en servicios mayoritarios antes de 2026.</li>
+        <li>Aislamiento por sitio habilitado en todos los navegadores de escritorio.</li>
+        <li>Filtrado UI en móviles que bloquea permisos abusivos.</li>
+        <li>SBOM integrado en pipelines de desarrollo continuo.</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Guía de Seguridad Web. Visión a futuro.</p>
+      <p>Contenido en constante evolución.</p>
+    </div>
+  </footer>
+  <script src="/js/menu.js"></script>
+</body>
+</html>

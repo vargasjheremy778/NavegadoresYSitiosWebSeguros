@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/general.css">
+    <link rel="stylesheet" href="/css/menu.css">
+</head>
+<body>
+    <!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="sAbrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle" class="current">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+<script src="/js/menu.js"></script>
+</body>
+</html>

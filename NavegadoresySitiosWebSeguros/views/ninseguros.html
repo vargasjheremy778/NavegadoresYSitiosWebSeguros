@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navegadores Inseguros</title>
+  <link rel="stylesheet" href="/css/general.css">
+  <link rel="stylesheet" href="/css/menu.css">
+  <link rel="stylesheet" href="/css/ninseguros.css">
+   
+</head>
+<body>
+<!-- Encabezado con menú hamburguesa -->
+<header class="site-header">
+  <div class="logo">Menú</div>
+  <!-- Botón hamburguesa -->
+  <button class="nav-toggle" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+  </button>
+  <!-- Menú de navegación -->
+   <div class="nav-container">
+       <nav class="main-nav">
+  <ul>
+    <li><a href="/inicio.html">Inicio</a></li>
+    <li><a href="/views/historia.html">Historia</a></li>
+
+    <!-- Submenú -->
+    <li class="has-submenu">
+      <button class="submenu-toggle">Seguridad de navegadores</button>
+      <ul class="submenu">
+        <li><a href="/views/nseguros.html">Navegadores seguros</a></li>
+        <li><a href="/views/ninseguros.html" class="current">Características de inseguridad</a></li>
+        <li><a href="/views/sitiosnoseguros.html">Reconocer sitios no seguros</a></li>
+         <li><a href="/views/reforzarseguridad.html">Reforzar seguridad</a></li>
+      </ul>
+    </li>
+    <li><a href="/views/tendencias.html">Tendencias futuras</a></li>
+    <li><a href="/views/recursos.html">Recursos adicionales</a></li>
+    <li><a href="/views/reportar.html" class="highlight">⚠️ Reportar sitios no seguros</a></li>
+  </ul>
+</nav>
+    </div>
+</header>
+  <!-- Encabezado específico -->
+  <header class="header">
+    <div class="container">
+      <h1 id="title-insecure">Características de inseguridad</h1>
+      <p id="subtitle-insecure">
+        Conoce los factores que comprometen la seguridad de tu navegador.
+      </p>
+    </div>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="container">
+
+    <!-- Sección navegadores inseguros -->
+    <section id="Inseguros" class="feature">
+      <h2 id="heading-insecure">Qué convierte a un navegador en inseguro</h2>
+      <ul id="list-insecure">
+        <li id="item-updates">
+          <strong>Falta de actualizaciones:</strong> no recibe parches de seguridad.
+        </li>
+        <li id="item-encryption">
+          <strong>Cifrado obsoleto:</strong> no soporta TLS 1.3 o fuerza HTTP.
+        </li>
+        <li id="item-telemetry">
+          <strong>Telemetría intrusiva:</strong> recopila datos sin consentimiento.
+        </li>
+        <li id="item-sandbox">
+          <strong>Ausencia de sandboxing:</strong> facilita escalada de privilegios.
+        </li>
+        <li id="item-blockers">
+          <strong>Sin bloqueadores integrados:</strong> permite rastreadores por defecto.
+        </li>
+        <li id="item-extensions">
+          <strong>Extensiones no revisadas:</strong> riesgo de complementos maliciosos.
+        </li>
+      </ul>
+    </section>
+    <!-- Sección: Historia y evolución de la seguridad -->
+<section id="historia-seguridad" class="feature-card timeline-section">
+  <h2 class="section-title">Historia y evolución de la seguridad en navegadores</h2>
+  <p class="section-intro">
+    Desde la aparición de Mosaic en 1993 hasta los navegadores modernos, 
+    la seguridad ha recorrido un largo camino. A continuación una línea 
+    de tiempo con hitos clave:
+  </p>
+  <ul class="timeline-list">
+    <li class="timeline-item"><strong>1995:</strong> IE 1.0 introduce ActiveX, abre puertas a malware.</li>
+    <li class="timeline-item"><strong>1998:</strong> Netscape lanza certificados SSL de 128 bits.</li>
+    <li class="timeline-item"><strong>2004:</strong> Firefox 1.0 implementa bloqueador de ventanas emergentes.</li>
+    <li class="timeline-item"><strong>2008:</strong> Chrome llega con sandboxing por proceso.</li>
+    <li class="timeline-item"><strong>2014:</strong> HSTS y CSP se estandarizan para mitigar ataques XSS.</li>
+    <li class="timeline-item"><strong>2020+:</strong> DNS-over-HTTPS y TLS 1.3 se adoptan masivamente.</li>
+  </ul>
+</section>
+
+<!-- Sección: Principales vulnerabilidades históricas -->
+<section id="vulnerabilidades-historicas" class="feature-card vuln-section">
+  <h2 class="section-title">Principales vulnerabilidades que explotaron navegadores</h2>
+  <table class="browser-table vuln-table">
+    <thead>
+      <tr>
+        <th class="table-header">Año</th>
+        <th class="table-header">Vulnerabilidad</th>
+        <th class="table-header">Impacto</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="table-row">
+        <td class="table-cell">2010</td>
+        <td class="table-cell">Zero-day en JavaScript (CVE-2010-0249)</td>
+        <td class="table-cell">Ejecutaba código arbitrario en Firefox 3.6</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">2012</td>
+        <td class="table-cell">Compilación de fuentes en IE (CVE-2012-4792)</td>
+        <td class="table-cell">Elevación de privilegios en Windows</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">2016</td>
+        <td class="table-cell">Bleichenbacher en TLS (CVE-2016-0701)</td>
+        <td class="table-cell">Filtrado de tráfico cifrado en Chrome y Edge</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">2019</td>
+        <td class="table-cell">WebGL sandbox escape</td>
+        <td class="table-cell">Acceso a memoria fuera del sandbox en Chrome 72</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Sección: Comparativa de motores de renderizado -->
+<section id="motores-renderizado" class="feature-card render-section">
+  <h2 class="section-title">Comparativa de motores de renderizado</h2>
+  <p class="section-intro">
+    Cada motor implementa características de seguridad distintas. 
+    Esta tabla te ayuda a entender sus diferencias:
+  </p>
+  <table class="browser-table render-table">
+    <thead>
+      <tr>
+        <th class="table-header">Motor</th>
+        <th class="table-header">Sandboxing</th>
+        <th class="table-header">Actualizaciones automáticas</th>
+        <th class="table-header">Soporte CSP</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="table-row">
+        <td class="table-cell">Blink (Chrome/Edge)</td>
+        <td class="table-cell">Por proceso</td>
+        <td class="table-cell">Sí</td>
+        <td class="table-cell">Completo</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">Gecko (Firefox)</td>
+        <td class="table-cell">Por pestaña</td>
+        <td class="table-cell">Sí</td>
+        <td class="table-cell">Completo</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">WebKit (Safari)</td>
+        <td class="table-cell">Limitado</td>
+        <td class="table-cell">Manual</td>
+        <td class="table-cell">Parcial</td>
+      </tr>
+      <tr class="table-row">
+        <td class="table-cell">Trident (IE)</td>
+        <td class="table-cell">Sin sandbox moderno</td>
+        <td class="table-cell">No</td>
+        <td class="table-cell">No</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Sección: Buenas prácticas avanzadas -->
+<section id="mitigacion-avanzada" class="feature-card mitigation-section">
+  <h2 class="section-title">Prácticas avanzadas de mitigación</h2>
+  <ul class="mitigation-list">
+    <li class="mitigation-item">
+      <strong>Auto-actualización forzada:</strong> configura GPO o políticas corporativas para no depender del usuario.
+    </li>
+    <li class="mitigation-item">
+      <strong>Aislamiento de usuario:</strong> utiliza perfiles de navegador distintos para cada tipo de actividad.
+    </li>
+    <li class="mitigation-item">
+      <strong>Políticas de seguridad de grupo (GPO):</strong> deshabilita plugins inseguros (Flash, Java).
+    </li>
+    <li class="mitigation-item">
+      <strong>Revisión continua:</strong> integra alertas de CVE con tu SIEM para recibir notificaciones de cero-day.
+    </li>
+  </ul>
+</section>
+
+  </main>
+
+  <!-- Pie de página -->
+   <footer>
+        <div class="container">
+            <!-- Texto de derechos de autor -->
+            <p>© 2025 Guía Definitiva de Navegadores Seguros. Todos los derechos reservados.</p>
+            <!-- Aviso sobre la naturaleza educativa del sitio -->
+            <p>Este sitio es educativo y no sustituye el consejo de profesionales de seguridad informática.</p>
+        </div>
+    </footer>
+    <script src="/js/menu.js"></script>
+</body>
+</html>
